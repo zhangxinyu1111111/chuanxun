@@ -1,0 +1,26 @@
+{
+  "name": "Milk · 传讯",
+  "short_name": "Milk",
+  "description": "一座只属于你和 TA 的液态玻璃小屋。字卡、同频、音乐、问问他。",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#eef1f7",
+  "theme_color": "#eef1ff",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["lifestyle", "social"],
+  "icons": [
+    { "src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "传讯", "short_name": "传讯", "url": "./#/chat", "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "问问他", "short_name": "问问他", "url": "./#/ask", "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "一起听", "short_name": "一起听", "url": "./#/music", "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

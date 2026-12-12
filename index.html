@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Milk · 传讯</title>
+<meta name="description" content="Milk 传讯 —— 一座只属于你和 TA 的液态玻璃小屋。字卡、同频、音乐、问问他。">
+<meta name="theme-color" id="metaThemeColor" content="#eef1ff">
+<meta name="format-detection" content="telephone=no,address=no,email=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Milk">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="64x64" href="./assets/icon-64.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+<link rel="apple-touch-icon" href="./assets/icon-180.png">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true">
+  <span class="blob b1"></span>
+  <span class="blob b2"></span>
+  <span class="blob b3"></span>
+  <span class="blob b4"></span>
+  <span class="blob b5"></span>
+  <div class="ambient-veil"></div>
+  <div class="grain"></div>
+</div>
+
+<div class="phone" id="phone">
+  <div class="phone-screen">
+    <div class="statusbar" id="statusbar" aria-hidden="true">
+      <span class="status-time" id="statusTime">9:41</span>
+      <span class="status-right">
+        <svg viewBox="0 0 20 14" width="17" height="12" fill="currentColor"><rect x="0" y="9" width="3" height="5" rx="1"/><rect x="5" y="6.5" width="3" height="7.5" rx="1"/><rect x="10" y="3.5" width="3" height="10.5" rx="1"/><rect x="15" y="0" width="3" height="14" rx="1"/></svg>
+        <svg viewBox="0 0 18 14" width="16" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 5.2a11 11 0 0 1 15 0"/><path d="M4.3 8.1a7 7 0 0 1 9.4 0"/><path d="M7.2 11a3 3 0 0 1 3.6 0"/><circle cx="9" cy="13" r=".7" fill="currentColor" stroke="none"/></svg>
+        <svg viewBox="0 0 26 14" width="24" height="13" fill="none"><rect x=".8" y=".8" width="22" height="12.4" rx="3.4" stroke="currentColor" stroke-opacity=".45" stroke-width="1.2"/><rect x="2.6" y="2.6" width="17" height="8.8" rx="2" fill="currentColor"/><path d="M25 5v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" fill-opacity=".5"/></svg>
+      </span>
+    </div>
+
+    <main class="view" id="view" role="main"></main>
+
+    <nav class="tabbar glass" id="tabbar" aria-label="主导航">
+      <button class="tab" data-tab="home" aria-label="主页">
+        <span class="tab-ico" data-icon="home"></span><span class="tab-label">主页</span>
+      </button>
+      <button class="tab" data-tab="chat" aria-label="传讯">
+        <span class="tab-ico" data-icon="chat"></span><span class="tab-label">传讯</span><span class="tab-badge" id="chatBadge" hidden></span>
+      </button>
+      <button class="tab" data-tab="group" aria-label="群聊">
+        <span class="tab-ico" data-icon="users"></span><span class="tab-label">群聊</span>
+      </button>
+      <button class="tab" data-tab="apps" aria-label="应用">
+        <span class="tab-ico" data-icon="grid"></span><span class="tab-label">应用</span>
+      </button>
+      <button class="tab" data-tab="settings" aria-label="设置">
+        <span class="tab-ico" data-icon="sliders"></span><span class="tab-label">设置</span>
+      </button>
+      <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
+    </nav>
+  </div>
+  <span class="home-indicator" aria-hidden="true"></span>
+</div>
+
+<div class="layer" id="layer" aria-hidden="true">
+  <div class="layer-backdrop" data-close="1"></div>
+  <div class="layer-host" id="layerHost"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<input type="file" id="avatarInput" accept="image/*" hidden>
+<input type="file" id="coverInput" accept="image/*" hidden>
+
+<script src="./js/data.js"></script>
+<script src="./js/store.js"></script>
+<script src="./js/ui.js"></script>
+<script src="./js/audio.js"></script>
+<script src="./js/home.js"></script>
+<script src="./js/chat.js"></script>
+<script src="./js/group.js"></script>
+<script src="./js/ask.js"></script>
+<script src="./js/music.js"></script>
+<script src="./js/sync.js"></script>
+<script src="./js/recall.js"></script>
+<script src="./js/cards.js"></script>
+<script src="./js/settings.js"></script>
+<script src="./js/apps.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>

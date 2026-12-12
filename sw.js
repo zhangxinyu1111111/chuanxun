@@ -3,7 +3,7 @@
    策略：应用外壳与静态资源 cache-first，网络只做后台更新。
    本站没有任何外部请求，首屏所需文件全部在本地缓存。 */
 
-const VERSION = "milk-v2.0.3";
+const VERSION = "milk-v2.0.4";
 const CACHE = "milk-shell-" + VERSION;
 
 const ASSETS = [

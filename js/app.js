@@ -196,10 +196,18 @@
         navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {});
       });
       let refreshed = false;
+      const hadController = !!navigator.serviceWorker.controller;
       navigator.serviceWorker.addEventListener("controllerchange", () => {
         if (refreshed) return;
         refreshed = true;
-        // 新版本在下次进入时生效，避免打断正在输入的消息
+        // 第一次安装不刷新；版本更新时自动重载，让新样式立即生效
+        if (!hadController) return;
+        const el = document.activeElement;
+        if (el && (el.tagName === "TEXTAREA" || el.tagName === "INPUT")) {
+          U.toast("新版本已就绪，重新打开后生效");
+          return;
+        }
+        location.reload();
       });
     }
 

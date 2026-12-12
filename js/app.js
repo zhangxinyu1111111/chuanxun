@@ -193,7 +193,9 @@
     // service worker
     if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
       window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {});
+        navigator.serviceWorker.register("./sw.js", { scope: "./" })
+          .then((reg) => { reg.update().catch(() => {}); })
+          .catch(() => {});
       });
       let refreshed = false;
       const hadController = !!navigator.serviceWorker.controller;

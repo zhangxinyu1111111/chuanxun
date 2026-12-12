@@ -2,6 +2,8 @@
 
 一座只属于你和 TA 的液态玻璃小屋。基于 `aielin17/milk` 的「传讯」概念做了全新 UI 与功能重组，界面气质参考 `yanxu233.github.io/jinzhierchuan` 的极简手机界面，代码与文案均为本项目的独立实现。
 
+> **线上地址**：<https://zhangxinyu1111111.github.io/chuanxun/>（GitHub Pages，手机可直接打开并「添加到主屏幕」）
+
 > 所有内容保存在浏览器本机（localStorage），没有账号、没有服务器、没有任何外部请求。字卡与回复由预置文本 + 随机逻辑生成，仅供温柔消遣。
 
 ---

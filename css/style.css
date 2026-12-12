@@ -224,7 +224,6 @@ textarea { resize: none; }
 .view::-webkit-scrollbar { display: none; }
 @media (max-width: 759px) {
   .view { padding-top: calc(14px + env(safe-area-inset-top)); }
-  .chat-head, .group-head { padding-top: calc(14px + env(safe-area-inset-top)); }
   #chatInput, #groupInput, .ask-input, .input { font-size: 16px; }
 }
 .view.chat-mode {
@@ -866,4 +865,29 @@ html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after 
   .quick-grid { gap: 8px; }
   .card-tiles { grid-template-columns: repeat(5, 1fr); }
   .apps-grid { gap: 8px; }
+}
+
+/* iPhone / PWA safe areas — keep after component rules so padding wins */
+@media (max-width: 759px) {
+  .view:not(.chat-mode) {
+    padding-left: max(18px, env(safe-area-inset-left));
+    padding-right: max(18px, env(safe-area-inset-right));
+  }
+  .chat-head, .group-head {
+    padding-top: calc(14px + env(safe-area-inset-top));
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
+  .composer-dock {
+    padding-left: max(14px, env(safe-area-inset-left));
+    padding-right: max(14px, env(safe-area-inset-right));
+  }
+  .tabbar {
+    left: max(13px, env(safe-area-inset-left));
+    right: max(13px, env(safe-area-inset-right));
+  }
+  .member-bar {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
 }
